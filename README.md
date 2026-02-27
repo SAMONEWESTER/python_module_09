@@ -432,7 +432,7 @@ flowchart TD
     C -->|'radio'| E[All other field constraints]
     E --> F{All fields pass?}
     F -->|No| G[❌ ValidationError\nfield-level errors]
-    F -->|Yes| H[@model_validator runs]
+    F -->|Yes| H[model_validator runs]
     H --> I{Rule 1: ID starts with AC?}
     I -->|No| J[❌ ValueError]
     I -->|Yes| K{Rule 2: physical → verified?}
