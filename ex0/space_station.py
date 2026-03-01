@@ -285,14 +285,28 @@ def main() -> None:
         "  Attempting to create station with:", "CYAN"
     )
     print_animation(
-        "    crew_size=50\t(max is 20)".expandtabs(TAB_SPACE), "YELLOW"
-    )
-    print_animation(
-        "    power_level=150.0\t(max is 100.0)".expandtabs(TAB_SPACE),
+        "    station_id='X'\t(min length is 3)\n".expandtabs(TAB_SPACE + 24),
         "YELLOW"
     )
     print_animation(
-        "    station_id='X'\t(min length is 3)\n".expandtabs(TAB_SPACE),
+        "    name=40\t"
+        "(should be a string not an integer)\n".expandtabs(TAB_SPACE + 24),
+        "YELLOW"
+    )
+    print_animation(
+        "    crew_size=50\t(max is 20)".expandtabs(TAB_SPACE + 24), "YELLOW"
+    )
+    print_animation(
+        "    power_level=150.0\t(max is 100.0)".expandtabs(TAB_SPACE + 24),
+        "YELLOW"
+    )
+    print_animation(
+        "    oxygen_level=101.0\t(max is 100.0)".expandtabs(TAB_SPACE + 24),
+        "YELLOW"
+    )
+    print_animation(
+        "    last_maintenance=2024-0a-01T00:a0:0b\t"
+        "(not a valid date and time)".expandtabs(TAB_SPACE),
         "YELLOW"
     )
 
